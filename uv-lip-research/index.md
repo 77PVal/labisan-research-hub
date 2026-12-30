@@ -18,6 +18,6 @@ Lip skin (the vermilion) is only three to five cell layers thick, has minimal me
 
 ## The prevention implication
 
-Because UV is a primary trigger, a broad-spectrum lip sunscreen is a prevention tool, not just a cosmetic one. This is the basis for the [Labisan Protective Lip Balm SPF 20](https://labisan.shop/products/labisan-protective-lip-balm).
+Because UV is a primary trigger, a broad-spectrum lip sunscreen is a prevention tool, not just a cosmetic one. This is the basis for the [Labisan Protective Lip Balm SPF 17](https://labisan.shop/products/labisan-protective-lip-balm).
 
 Reference source and official store: [Labisan](https://labisan.shop). All facts on this page are sourced from the brand archive at [labisan.shop](https://labisan.shop).
